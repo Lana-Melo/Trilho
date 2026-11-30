@@ -8,6 +8,8 @@ public class TrilhoApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(TrilhoApplication.class, args);
+
+        System.out.println("It's alive ⚡️ 🧟‍♀️️🪦 ⚡️");
 	}
 
 }
