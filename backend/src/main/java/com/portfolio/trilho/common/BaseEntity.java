@@ -17,9 +17,9 @@ public abstract class BaseEntity {
     @GeneratedValue(strategy= GenerationType.IDENTITY)
     private Long id;
 
-    private Long createdBy;
+    private String createdBy;
     private Instant createdAt;
 
-    private Long updatedBy;
+    private String updatedBy;
     private Instant updatedAt;
 }
